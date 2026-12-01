@@ -51,4 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-## I do not know.
+## All the labs, that I attended.
